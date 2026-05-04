@@ -1,0 +1,28 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Obsidian
+.obsidian
+.vault
+
+# Node (optional, for future extensions)
+node_modules/
+*.log
+npm-debug.log*
+
+# Backup files
+*.bak
+*.tmp
+*~
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS-specific
+Thumbs.db
+desktop.ini
