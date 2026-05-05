@@ -1,0 +1,39 @@
+<svg width="1200" height="620" viewBox="0 0 1200 620" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="620" rx="28" fill="#F7F8F5"/>
+  <rect x="70" y="70" width="1060" height="480" rx="20" fill="#222B27"/>
+  <rect x="104" y="108" width="500" height="404" rx="14" fill="#FDFBF6"/>
+  <text x="136" y="158" fill="#24302B" font-family="Inter, PingFang SC, Arial, sans-serif" font-size="30" font-weight="800">/daily-assistant</text>
+  <text x="136" y="190" fill="#6D756E" font-family="Inter, PingFang SC, Arial, sans-serif" font-size="17">输入任务，选择模式，确认同步</text>
+  <rect x="136" y="226" width="408" height="52" rx="10" fill="#F1EEE7" stroke="#D8D2C7"/>
+  <text x="158" y="258" fill="#24302B" font-family="Inter, PingFang SC, Arial, sans-serif" font-size="17">记一下 明天上午准备面试</text>
+  <rect x="136" y="304" width="118" height="42" rx="21" fill="#D95B43"/>
+  <text x="166" y="331" fill="#FFFFFF" font-family="Inter, PingFang SC, Arial, sans-serif" font-size="15" font-weight="700">工作</text>
+  <rect x="270" y="304" width="118" height="42" rx="21" fill="#5CA978"/>
+  <text x="300" y="331" fill="#FFFFFF" font-family="Inter, PingFang SC, Arial, sans-serif" font-size="15" font-weight="700">休闲</text>
+  <rect x="404" y="304" width="118" height="42" rx="21" fill="#2F3A35"/>
+  <text x="434" y="331" fill="#FFFFFF" font-family="Inter, PingFang SC, Arial, sans-serif" font-size="15" font-weight="700">混合</text>
+  <rect x="136" y="386" width="408" height="76" rx="12" fill="#FFFFFF" stroke="#D8D2C7"/>
+  <text x="158" y="418" fill="#24302B" font-family="Inter, PingFang SC, Arial, sans-serif" font-size="17" font-weight="700">已生成 4 个日历事件</text>
+  <text x="158" y="444" fill="#6D756E" font-family="Inter, PingFang SC, Arial, sans-serif" font-size="15">任务提醒 10 分钟前 · 餐点提醒 30 分钟前</text>
+
+  <path d="M640 310H748" stroke="#E9DFC8" stroke-width="5" stroke-linecap="round"/>
+  <path d="M728 292L748 310L728 328" stroke="#E9DFC8" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <rect x="780" y="108" width="316" height="404" rx="34" fill="#FDFBF6"/>
+  <rect x="802" y="132" width="272" height="356" rx="24" fill="#FFFFFF" stroke="#D8D2C7"/>
+  <text x="830" y="174" fill="#24302B" font-family="Inter, PingFang SC, Arial, sans-serif" font-size="22" font-weight="800">今天</text>
+  <text x="1002" y="174" fill="#6D756E" font-family="Inter, PingFang SC, Arial, sans-serif" font-size="14">iPhone 日历</text>
+  <line x1="830" y1="202" x2="1048" y2="202" stroke="#E5DED2"/>
+  <text x="830" y="238" fill="#6D756E" font-family="Inter, PingFang SC, Arial, sans-serif" font-size="14">09:00</text>
+  <rect x="890" y="218" width="140" height="42" rx="8" fill="#F4DAD3"/>
+  <text x="904" y="244" fill="#7E2E20" font-family="Inter, PingFang SC, Arial, sans-serif" font-size="14" font-weight="700">面试准备</text>
+  <text x="830" y="306" fill="#6D756E" font-family="Inter, PingFang SC, Arial, sans-serif" font-size="14">13:00</text>
+  <rect x="890" y="286" width="124" height="42" rx="8" fill="#F4E6C7"/>
+  <text x="904" y="312" fill="#7C591F" font-family="Inter, PingFang SC, Arial, sans-serif" font-size="14" font-weight="700">短期任务</text>
+  <text x="830" y="374" fill="#6D756E" font-family="Inter, PingFang SC, Arial, sans-serif" font-size="14">15:00</text>
+  <rect x="890" y="354" width="112" height="42" rx="8" fill="#DCECDF"/>
+  <text x="904" y="380" fill="#24563A" font-family="Inter, PingFang SC, Arial, sans-serif" font-size="14" font-weight="700">习惯练习</text>
+  <text x="830" y="442" fill="#6D756E" font-family="Inter, PingFang SC, Arial, sans-serif" font-size="14">18:30</text>
+  <rect x="890" y="422" width="132" height="42" rx="8" fill="#DDE5F0"/>
+  <text x="904" y="448" fill="#284263" font-family="Inter, PingFang SC, Arial, sans-serif" font-size="14" font-weight="700">项目工作</text>
+</svg>
